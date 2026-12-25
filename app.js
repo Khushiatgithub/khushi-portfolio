@@ -311,6 +311,100 @@
         </svg>`;
     }
 
+    if (type === "prahari") {
+      return `
+        <svg class="visual-svg" viewBox="0 0 320 132" role="img" aria-label="PRAHARI-AI geospatial cash-out zone prediction and transaction graph diagram">
+          <!-- Subtle grid lines echoing geo map -->
+          <g stroke="var(--border)" stroke-width="0.8" opacity="0.6">
+            <line x1="20" y1="24" x2="300" y2="24"/>
+            <line x1="20" y1="62" x2="300" y2="62"/>
+            <line x1="20" y1="100" x2="300" y2="100"/>
+            <line x1="76" y1="10" x2="76" y2="118"/>
+            <line x1="160" y1="10" x2="160" y2="118"/>
+            <line x1="244" y1="10" x2="244" y2="118"/>
+          </g>
+          <!-- Transaction trails converging on predicted cash-out zone -->
+          <path d="M44 38 Q98 44, 158 64" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-dasharray="3 2"/>
+          <path d="M56 96 Q106 88, 158 64" fill="none" stroke="var(--accent)" stroke-width="1.4"/>
+          <path d="M254 32 Q208 42, 158 64" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-dasharray="3 2"/>
+          <path d="M268 88 Q214 82, 158 64" fill="none" stroke="var(--chart-alert)" stroke-width="1.4"/>
+
+          <!-- Cash-out risk concentric rings -->
+          <circle cx="158" cy="64" r="34" fill="rgba(240, 138, 123, 0.08)" stroke="var(--chart-alert)" stroke-width="1" stroke-dasharray="3 3"/>
+          <circle cx="158" cy="64" r="20" fill="rgba(240, 138, 123, 0.16)" stroke="var(--chart-alert)" stroke-width="1.3"/>
+          <circle cx="158" cy="64" r="6" fill="var(--chart-alert)" stroke="var(--bg-elevated)" stroke-width="2"/>
+
+          <!-- Source nodes -->
+          <circle cx="44" cy="38" r="5" fill="var(--bg-elevated)" stroke="var(--accent)" stroke-width="1.8"/>
+          <circle cx="56" cy="96" r="5" fill="var(--accent)"/>
+          <circle cx="254" cy="32" r="5" fill="var(--bg-elevated)" stroke="var(--accent)" stroke-width="1.8"/>
+          <circle cx="268" cy="88" r="5" fill="var(--chart-alert)" opacity="0.85"/>
+
+          <rect x="12" y="106" width="112" height="20" rx="10" fill="var(--bg-elevated)" stroke="var(--border)"/>
+          <text x="68" y="119" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.6" font-weight="600" fill="var(--accent)">8-Module Pipeline</text>
+          <rect x="196" y="106" width="112" height="20" rx="10" fill="var(--bg-elevated)" stroke="var(--border)"/>
+          <text x="252" y="119" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.6" fill="var(--chart-alert)">Cash-Out Zone</text>
+        </svg>`;
+    }
+
+    if (type === "aadhaar") {
+      return `
+        <svg class="visual-svg" viewBox="0 0 320 132" role="img" aria-label="Aadhaar enrolment and update analytics across 5 states">
+          <g stroke="var(--border)" stroke-width="1">
+            <line x1="28" y1="30" x2="292" y2="30"/>
+            <line x1="28" y1="62" x2="292" y2="62"/>
+            <line x1="28" y1="94" x2="292" y2="94"/>
+          </g>
+          <!-- Stylized abstract 5-state indicator bars (no invented per-state values) -->
+          <rect x="44" y="48" width="28" height="46" rx="5" fill="var(--accent)" opacity="0.85"/>
+          <rect x="92" y="56" width="28" height="38" rx="5" fill="var(--accent)" opacity="0.65"/>
+          <rect x="140" y="64" width="28" height="30" rx="5" fill="var(--accent)" opacity="0.52"/>
+          <rect x="188" y="44" width="28" height="50" rx="5" fill="var(--accent)" opacity="0.78"/>
+          <rect x="236" y="58" width="28" height="36" rx="5" fill="var(--accent)" opacity="0.6"/>
+          <!-- Volatility trend ribbon -->
+          <path d="M36 52 Q90 36, 154 58 T276 42" fill="none" stroke="var(--ink)" stroke-width="1.4" stroke-dasharray="3 2" opacity="0.6"/>
+          <g font-family="JetBrains Mono, monospace" font-size="7.5" fill="var(--ink-muted)" text-anchor="middle">
+            <text x="58" y="106">BR</text>
+            <text x="106" y="106">RJ</text>
+            <text x="154" y="106">KL</text>
+            <text x="202" y="106">WB</text>
+            <text x="250" y="106">J&amp;K</text>
+          </g>
+          <rect x="18" y="8" width="122" height="20" rx="10" fill="var(--bg-elevated)" stroke="var(--border)"/>
+          <text x="79" y="21" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.8" font-weight="600" fill="var(--accent)">828,656 total</text>
+          <rect x="184" y="8" width="118" height="20" rx="10" fill="var(--bg-elevated)" stroke="var(--border)"/>
+          <text x="243" y="21" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" fill="var(--ink-secondary)">3–4 mo volatility</text>
+        </svg>`;
+    }
+
+    if (type === "somnopredict") {
+      return `
+        <svg class="visual-svg" viewBox="0 0 320 132" role="img" aria-label="SomnoPredict sleep duration forecasting curve">
+          <g stroke="var(--border)" stroke-width="1">
+            <line x1="18" y1="30" x2="302" y2="30"/>
+            <line x1="18" y1="62" x2="302" y2="62"/>
+            <line x1="18" y1="94" x2="302" y2="94"/>
+          </g>
+          <!-- Soft confidence band -->
+          <path d="M18 68 C68 42, 118 82, 168 54 C218 28, 258 64, 302 48 L302 68 C258 84, 218 48, 168 74 C118 102, 68 62, 18 88 Z"
+                fill="rgba(91, 192, 190, 0.14)"/>
+          <!-- Sleep forecast wave -->
+          <path d="M18 78 C68 52, 118 92, 168 64 C218 38, 258 74, 302 58"
+                fill="none" stroke="var(--accent)" stroke-width="2.3" stroke-linecap="round"/>
+          <!-- Sample dots -->
+          <circle cx="68" cy="66" r="4" fill="var(--bg-elevated)" stroke="var(--accent)" stroke-width="1.8"/>
+          <circle cx="168" cy="64" r="5" fill="var(--accent)"/>
+          <circle cx="258" cy="68" r="4" fill="var(--bg-elevated)" stroke="var(--accent)" stroke-width="1.8"/>
+          <!-- Badges -->
+          <rect x="18" y="104" width="112" height="20" rx="10" fill="var(--bg-elevated)" stroke="var(--border)"/>
+          <text x="74" y="117" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.8" font-weight="600" fill="var(--accent)">MAE: 0.8 hrs</text>
+          <rect x="190" y="104" width="112" height="20" rx="10" fill="var(--bg-elevated)" stroke="var(--border)"/>
+          <text x="246" y="117" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.6" fill="var(--ink-secondary)">Random Forest</text>
+          <!-- Crescent moon motif -->
+          <path d="M286 18 a9 9 0 1 0 6 14 a7 7 0 1 1 -6 -14 Z" fill="var(--accent)" opacity="0.8"/>
+        </svg>`;
+    }
+
     return `
       <svg class="visual-svg" viewBox="0 0 320 132" role="img" aria-label="Electricity anomaly detection time-series visualization with historical twin deviation">
         <g stroke="var(--border)" stroke-width="1">
@@ -693,6 +787,9 @@
     { label: "Open Case Study: SupportPilot", group: "Project", action: () => openProjectModal("supportpilot") },
     { label: "Open Case Study: EllipticGNN", group: "Project", action: () => openProjectModal("ellipticgnn") },
     { label: "Open Case Study: Electricity Anomaly XAI", group: "Project", action: () => openProjectModal("electricity-xai") },
+    { label: "Open Case Study: PRAHARI-AI", group: "Project", action: () => openProjectModal("prahari-ai") },
+    { label: "Open Case Study: Aadhaar Enrolment Analytics", group: "Project", action: () => openProjectModal("aadhaar-analytics") },
+    { label: "Open Case Study: SomnoPredict", group: "Project", action: () => openProjectModal("somnopredict") },
     { label: "Copy Email (khushi811514@gmail.com)", group: "Action", action: () => copyText(SITE_CONFIG.email, "Email copied!") },
     { label: "View Printable Resume", group: "Action", action: () => $("#open-resume-btn")?.click() },
   ];
