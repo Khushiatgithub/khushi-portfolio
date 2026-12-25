@@ -16,10 +16,11 @@ const SITE_CONFIG = {
   email: "khushi811514@gmail.com",
   resumePdfUrl: "", // Optional: place your PDF in this folder (e.g. "./Khushi_Resume.pdf")
   socials: {
-    // Replace these URLs with your exact profile links
+    // Replace empty URLs with your exact profile links
     linkedin: "",
-    github: "",
+    github: "https://github.com/Khushiatgithub",
     leetcode: "",
+    codechef: "https://www.codechef.com/users/khushi_28363",
   },
   heroStats: [
     { value: "203K+", label: "Bitcoin txns benchmarked", sub: "Springer LNNS · ICAIN 2026" },
