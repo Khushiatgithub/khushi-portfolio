@@ -283,6 +283,13 @@ const SITE_CONFIG = {
       highlight: "Merit Award",
     },
     {
+      year: "JEE",
+      title: "Top 4% in JEE",
+      org: "Joint Entrance Examination",
+      detail: "Ranked in the Top 4% nationwide in JEE.",
+      highlight: "Top 4%",
+    },
+    {
       year: "NPTEL",
       title: "Top 2% — Soft Skills Course",
       org: "IIT Kanpur",
